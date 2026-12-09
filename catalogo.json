@@ -119,6 +119,14 @@
       "descripcion": "Reproductor de video",
       "icono": "https://www.dropbox.com/scl/fi/vnxsfc37my1o48q3519qz/vlc.jpg?rlkey=s5cgpt787z34gmwrbq3jgufj5&st=aiv5mo0m&dl=0",
       "url": "https://www.dropbox.com/scl/fi/z8z3i4mp243pjqmmets5h/vlc.apk?rlkey=84w79tjxyl9f5nj3fzcer219b&st=95eo82u5&dl=0"
+    },
+    {
+      "nombre": "Tienda actualización",
+      "version": "1.0",
+      "dispositivo": "Móvil",
+      "descripcion": "Utilerías",
+      "icono": "https://images.icon-icons.com/272/PNG/512/Downloads_29996.png",
+      "url": "https://dl.dropbox.com/scl/fi/50zqt96emqi0s5ifomxfp/tiend_actualizacion.apk?rlkey=dnwwk402lonzf3tmyzssaxzzk&st=bjnu6zil&dl=0"
     }
   ]
 }
